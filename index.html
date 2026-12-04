@@ -385,6 +385,10 @@
             <div class="skill-bar-head"><span>Prompt engineering</span><span class="skill-percent">40%</span></div>
             <div class="skill-bar-track"><span class="skill-bar-fill" style="width:40%"></span></div>
           </li>
+          <li class="skill-bar-row">
+            <div class="skill-bar-head"><span>Orquestación de agentes de IA</span><span class="skill-percent">40%</span></div>
+            <div class="skill-bar-track"><span class="skill-bar-fill" style="width:40%"></span></div>
+          </li>
         </ul>
       </div>
 
@@ -396,81 +400,79 @@
       <ul class="skill-tags">
         <li>Arquitectura de microservicios</li>
         <li>Diseño UI/UX</li>
-        <li>HTTP</li>
-        <li>Variables de entorno (.env)</li>
-        <li>npm</li>
-      </ul>
-    </div>
-
-    <div class="skill-tags-block skill-tags-block--learning reveal">
-      <h3 class="skill-tags-title">Actualmente aprendiendo</h3>
-      <ul class="skill-tags skill-tags--learning">
-        <li>Docker avanzado</li>
-        <li>CI/CD</li>
+        <li>Protocolo HTTP</li>
+        <li>Manejo de variables de entorno (.env)</li>
       </ul>
     </div>
   </section>
 
-  <!-- PROYECTOS: orden cronológico (2025 · 5to → 2026 · 6to), con espacio para imagen -->
+  <!-- PROYECTOS: orden cronológico inverso, de los más recientes a los más antiguos -->
   <section class="section" id="proyectos" data-tab="proyectos">
     <div class="section-head reveal">
       <span class="section-eyebrow">03 · Trabajo construido</span>
       <h2 class="section-title">Proyectos</h2>
       <p class="section-desc">
-        Siete sistemas completos, desarrollados a lo largo de mi paso por Kinal, la mayoría
+        Ocho sistemas completos, desarrollados a lo largo de mi paso por Kinal y otros retos técnicos, la mayoría
         en equipo aplicando metodologías ágiles. Desliza o usa las flechas para verlos todos.
       </p>
     </div>
 
     <div class="projects-carousel">
-      <div class="projects-track" id="projectsTrack">
+      <div class="carousel-stage">
+        <button class="carousel-arrow carousel-arrow--prev" id="projPrev" aria-label="Proyecto anterior">
+          <svg width="16" height="16" viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="projects-track" id="projectsTrack">
 
-      <!-- 2025 · 5to -->
+      <!-- 2026 · Hackathon -->
       <article class="project-card reveal">
-        <div class="project-visual" style="--lqip:url(data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABwAwCdASoYABAAPt1apkyopSOiMAgBEBuJZQCdMoAEZw9IwAAA/u+lL0Vpw3hV2u8ewWacdnF4KQHqGmagVqYlfA01/noQnSw3Q/eYfbUq2CPux1JjUNSV5tS6iFsh70gCqCZRjNYVFVjojGluAAAA)">
-          <img src="images/vet.webp" alt="Captura del proyecto Veterinaria" class="project-img" width="720" height="467" decoding="async"
+        <div class="project-visual">
+          <img src="images/eureka.webp" alt="Captura del proyecto EUREKA" class="project-img" width="720" height="405" decoding="async"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
           <div class="project-img-placeholder">
             <svg viewBox="0 0 24 24" width="26" height="26"><rect x="3.5" y="5" width="17" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8.5" cy="10" r="1.5" fill="currentColor"/><path d="m5 17 4.5-5 3.5 3.5 3-3 4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>images/vet.webp</span>
+            <span>images/eureka.webp</span>
           </div>
-          <span class="project-badge">2025 · 5to</span>
+          <span class="project-badge">2026 · Hackathon</span>
         </div>
         <div class="project-body">
-          <h3>Veterinaria</h3>
-          <p>Aplicación de gestión para clínicas veterinarias, desarrollada como proyecto independiente en Python.</p>
+          <h3>EUREKA</h3>
+          <p>Retos matemáticos de Password Game, con dificultad adaptable, puntos, ranking y panel docente.</p>
           <ul class="project-tech">
-            <li>Python</li>
+            <li>React</li><li>TypeScript</li><li>NestJS</li><li>Prisma</li><li>PostgreSQL</li><li>Docker</li>
           </ul>
           <div class="project-links">
-            <span class="project-link project-link--disabled">Repositorio privado</span>
-            <span class="project-link project-link--disabled">Sin despliegue público</span>
+            <a href="https://github.com/jeremy-maza/EUREKA" class="project-link" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1a7 7 0 0 0-2.2 13.6c.35.06.48-.15.48-.34v-1.2c-1.95.42-2.36-.94-2.36-.94-.32-.8-.78-1.02-.78-1.02-.64-.44.05-.43.05-.43.7.05 1.07.72 1.07.72.63 1.07 1.65.76 2.05.58.06-.46.25-.76.45-.94-1.56-.18-3.2-.78-3.2-3.47 0-.77.28-1.4.72-1.89-.07-.18-.31-.9.07-1.87 0 0 .59-.19 1.94.72a6.7 6.7 0 0 1 3.53 0c1.35-.91 1.94-.72 1.94-.72.38.97.14 1.69.07 1.87.45.49.72 1.12.72 1.89 0 2.7-1.65 3.29-3.22 3.47.26.22.48.65.48 1.31v1.94c0 .19.13.41.49.34A7 7 0 0 0 8 1Z" fill="currentColor"/></svg>
+              Repositorio
+            </a>
+            <a href="https://eureka.up.railway.app/" class="project-link" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 16 16"><path d="M6 2h8v8M14 2 6.5 9.5M4 4H2v10h10v-2" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Demo en Railway
+            </a>
           </div>
         </div>
       </article>
 
-      <!-- 2025 · 5to -->
       <article class="project-card reveal">
-        <div class="project-visual" style="--lqip:url(data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoYAA4APt1cpkyopSOiMAgBEBuJYgCsACLszTA38j2msLtCAAD+ciy3lE3tOhau07DMAA9QKmzevA+jyGS/IPwiiJH9/yJnDGGLYZnd3e0C8uc6epEwrbwcgLFajzMOr/iJtbUw/eLwLf1M7SAAAA==)">
-          <img src="images/takito.webp" alt="Captura del proyecto Ta'Kito" class="project-img" width="720" height="405" decoding="async"
+        <div class="project-visual">
+          <img src="images/etiquetas.webp" alt="Captura del proyecto Sistema de etiquetas" class="project-img" width="720" height="405" decoding="async"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
           <div class="project-img-placeholder">
-            <svg viewBox="0 0 24 24" width="26" height="26"><rect x="3.5" y="5" width="17" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8.5" cy="10" r="1.5" fill="currentColor"/><path d="m5 17 4.5-5 3.5 3.5 3-3 4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>images/takito.webp</span>
+            <span>images/etiquetas.webp</span>
           </div>
-          <span class="project-badge">2025 · 5to</span>
+          <span class="project-badge">2026 · Prácticas</span>
         </div>
         <div class="project-body">
-          <h3>Ta'Kito</h3>
-          <p>Sistema administrativo de escritorio para una taquería, enfocado en control de ventas e inventario del negocio.</p>
+          <h3>Sistema de etiquetas</h3>
+          <p>Gestiona y organiza etiquetas web para mejorar su categorización y encontrar contenido fácilmente.</p>
           <ul class="project-tech">
-            <li>Java</li><li>JavaFX</li><li>MySQL</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Node.js</li>
           </ul>
           <div class="project-links">
-            <a href="https://github.com/asiliezar-2024342/TaKito" class="project-link" target="_blank" rel="noopener noreferrer">
-              <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1a7 7 0 0 0-2.2 13.6c.35.06.48-.15.48-.34v-1.2c-1.95.42-2.36-.94-2.36-.94-.32-.8-.78-1.02-.78-1.02-.64-.44.05-.43.05-.43.7.05 1.07.72 1.07.72.63 1.07 1.65.76 2.05.58.06-.46.25-.76.45-.94-1.56-.18-3.2-.78-3.2-3.47 0-.77.28-1.4.72-1.89-.07-.18-.31-.9.07-1.87 0 0 .59-.19 1.94.72a6.7 6.7 0 0 1 3.53 0c1.35-.91 1.94-.72 1.94-.72.38.97.14 1.69.07 1.87.45.49.72 1.12.72 1.89 0 2.7-1.65 3.29-3.22 3.47.26.22.48.65.48 1.31v1.94c0 .19.13.41.49.34A7 7 0 0 0 8 1Z" fill="currentColor"/></svg>
-              Repositorio
-            </a>
+            <span class="project-link project-link--disabled">Repositorio privado</span>
             <span class="project-link project-link--disabled">Sin despliegue público</span>
           </div>
         </div>
@@ -489,7 +491,7 @@
         </div>
         <div class="project-body">
           <h3>UrBus</h3>
-          <p>Aplicación web para monitorear buses escolares en tiempo real, facilitando el seguimiento de rutas y la ubicación de estudiantes.</p>
+          <p>Monitoreo de buses escolares en tiempo real, con seguimiento de rutas y ubicación de estudiantes.</p>
           <ul class="project-tech">
             <li>JavaScript</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Leaflet</li><li>C++</li>
           </ul>
@@ -508,36 +510,6 @@
 
       <!-- 2026 · 6to -->
       <article class="project-card reveal">
-        <div class="project-visual" style="--lqip:url(data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAwCdASoYAA4APt1apkyopSOiMAgBEBuJQBOgBEBUOkr/pKFLBQAA/ulyNfCG1C5WpQzZr7DEfJ+lKs9U0W6NT/wtV0B/M4AAAA==)">
-          <img src="images/paysmart.webp" alt="Captura del proyecto PaySmart" class="project-img" width="720" height="405" decoding="async"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-          <div class="project-img-placeholder">
-            <svg viewBox="0 0 24 24" width="26" height="26"><rect x="3.5" y="5" width="17" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8.5" cy="10" r="1.5" fill="currentColor"/><path d="m5 17 4.5-5 3.5 3.5 3-3 4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>images/paysmart.webp</span>
-          </div>
-          <span class="project-badge">2026 · 6to</span>
-        </div>
-        <div class="project-body">
-          <h3>PaySmart</h3>
-          <p>Sistema bancario completo desarrollado en equipo, con autenticación, gestión de usuarios y módulos financieros independientes.</p>
-          <ul class="project-tech">
-            <li>Java</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Docker</li><li>C++</li>
-          </ul>
-          <div class="project-links">
-            <a href="https://github.com/Faze-Code-IN6AV/PaySmart.git" class="project-link" target="_blank" rel="noopener noreferrer">
-              <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1a7 7 0 0 0-2.2 13.6c.35.06.48-.15.48-.34v-1.2c-1.95.42-2.36-.94-2.36-.94-.32-.8-.78-1.02-.78-1.02-.64-.44.05-.43.05-.43.7.05 1.07.72 1.07.72.63 1.07 1.65.76 2.05.58.06-.46.25-.76.45-.94-1.56-.18-3.2-.78-3.2-3.47 0-.77.28-1.4.72-1.89-.07-.18-.31-.9.07-1.87 0 0 .59-.19 1.94.72a6.7 6.7 0 0 1 3.53 0c1.35-.91 1.94-.72 1.94-.72.38.97.14 1.69.07 1.87.45.49.72 1.12.72 1.89 0 2.7-1.65 3.29-3.22 3.47.26.22.48.65.48 1.31v1.94c0 .19.13.41.49.34A7 7 0 0 0 8 1Z" fill="currentColor"/></svg>
-              Repositorio
-            </a>
-            <a href="https://client-admin-kkrj.onrender.com/" class="project-link" target="_blank" rel="noopener noreferrer">
-              <svg width="16" height="16" viewBox="0 0 16 16"><path d="M6 2h8v8M14 2 6.5 9.5M4 4H2v10h10v-2" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Demo en Render
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 2026 · 6to -->
-      <article class="project-card reveal">
         <div class="project-visual" style="--lqip:url(data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACQAwCdASoYAAsAPt1ap0yopSOiMAgBEBuJYwCdAB6PStxXTm80AP7qI4pp/6ItBxrYBzAw1I701xRR+oyKWj9cv+zvQQ/EIhWjbOpWtAA+s+vzPWpniueWZxVfY0a6N7yMRrDsggpdZsG3A51gGDgdwm3JXE7oAAA=)">
           <img src="images/foodline.webp" alt="Captura del proyecto FoodLine" class="project-img" width="720" height="345" decoding="async"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
@@ -549,7 +521,7 @@
         </div>
         <div class="project-body">
           <h3>FoodLine</h3>
-          <p>Sistema completo de gestión para restaurantes, con módulos administrativos para pedidos, inventario y personal.</p>
+          <p>Gestiona pedidos, inventario y personal, y supervisa las operaciones diarias del restaurante.</p>
           <ul class="project-tech">
             <li>JavaScript</li><li>Node.js</li><li>Express</li><li>MySQL</li><li>C++</li>
           </ul>
@@ -559,6 +531,36 @@
               Repositorio
             </a>
             <a href="https://foodline-client-admin.onrender.com/" class="project-link" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 16 16"><path d="M6 2h8v8M14 2 6.5 9.5M4 4H2v10h10v-2" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Demo en Render
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2026 · 6to -->
+      <article class="project-card reveal">
+        <div class="project-visual" style="--lqip:url(data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAwCdASoYAA4APt1apkyopSOiMAgBEBuJQBOgBEBUOkr/pKFLBQAA/ulyNfCG1C5WpQzZr7DEfJ+lKs9U0W6NT/wtV0B/M4AAAA==)">
+          <img src="images/paysmart.webp" alt="Captura del proyecto PaySmart" class="project-img" width="720" height="405" decoding="async"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="project-img-placeholder">
+            <svg viewBox="0 0 24 24" width="26" height="26"><rect x="3.5" y="5" width="17" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8.5" cy="10" r="1.5" fill="currentColor"/><path d="m5 17 4.5-5 3.5 3.5 3-3 4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>images/paysmart.webp</span>
+          </div>
+          <span class="project-badge">2026 · 6to</span>
+        </div>
+        <div class="project-body">
+          <h3>PaySmart</h3>
+          <p>Gestión bancaria en equipo con autenticación, usuarios y módulos financieros independientes.</p>
+          <ul class="project-tech">
+            <li>Java</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Docker</li><li>C++</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/Faze-Code-IN6AV/PaySmart.git" class="project-link" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1a7 7 0 0 0-2.2 13.6c.35.06.48-.15.48-.34v-1.2c-1.95.42-2.36-.94-2.36-.94-.32-.8-.78-1.02-.78-1.02-.64-.44.05-.43.05-.43.7.05 1.07.72 1.07.72.63 1.07 1.65.76 2.05.58.06-.46.25-.76.45-.94-1.56-.18-3.2-.78-3.2-3.47 0-.77.28-1.4.72-1.89-.07-.18-.31-.9.07-1.87 0 0 .59-.19 1.94.72a6.7 6.7 0 0 1 3.53 0c1.35-.91 1.94-.72 1.94-.72.38.97.14 1.69.07 1.87.45.49.72 1.12.72 1.89 0 2.7-1.65 3.29-3.22 3.47.26.22.48.65.48 1.31v1.94c0 .19.13.41.49.34A7 7 0 0 0 8 1Z" fill="currentColor"/></svg>
+              Repositorio
+            </a>
+            <a href="https://client-admin-kkrj.onrender.com/" class="project-link" target="_blank" rel="noopener noreferrer">
               <svg width="16" height="16" viewBox="0 0 16 16"><path d="M6 2h8v8M14 2 6.5 9.5M4 4H2v10h10v-2" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
               Demo en Render
             </a>
@@ -579,7 +581,7 @@
         </div>
         <div class="project-body">
           <h3>Luma</h3>
-          <p>Gestor de tareas con fechas límite y niveles de prioridad, pensado para organizar el trabajo diario de forma simple.</p>
+          <p>Gestor de tareas con fechas límite, prioridades y seguimiento de actividades y pendientes diarios.</p>
           <ul class="project-tech">
             <li>JavaScript</li><li>Node.js</li><li>Express</li>
           </ul>
@@ -592,22 +594,49 @@
         </div>
       </article>
 
+      <!-- 2025 · 5to -->
       <article class="project-card reveal">
-        <div class="project-visual">
-          <img src="images/etiquetas.webp" alt="Captura del proyecto Sistema de etiquetas" class="project-img" width="720" height="405" decoding="async"
+        <div class="project-visual" style="--lqip:url(data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoYAA4APt1cpkyopSOiMAgBEBuJYgCsACLszTA38j2msLtCAAD+ciy3lE3tOhau07DMAA9QKmzevA+jyGS/IPwiiJH9/yJnDGGLYZnd3e0C8uc6epEwrbwcgLFajzMOr/iJtbUw/eLwLf1M7SAAAA==)">
+          <img src="images/takito.webp" alt="Captura del proyecto Ta'Kito" class="project-img" width="720" height="405" decoding="async"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
           <div class="project-img-placeholder">
-            <span>images/etiquetas.webp</span>
+            <svg viewBox="0 0 24 24" width="26" height="26"><rect x="3.5" y="5" width="17" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8.5" cy="10" r="1.5" fill="currentColor"/><path d="m5 17 4.5-5 3.5 3.5 3-3 4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>images/takito.webp</span>
           </div>
-          <span class="project-badge">2026 · Prácticas</span>
+          <span class="project-badge">2025 · 5to</span>
         </div>
         <div class="project-body">
-          <h3>Sistema de etiquetas</h3>
-          <p>Un sistema para gestionar y organizar etiquetas en aplicaciones web, permitiendo una mejor categorización y búsqueda de contenido.</p>
+          <h3>Ta'Kito</h3>
+          <p>Sistema de escritorio para una taquería: controla ventas, inventario y organiza operaciones diarias.</p>
           <ul class="project-tech">
-            <li>JavaScript</li>
-            <li>React</li>
-            <li>Node.js</li>
+            <li>Java</li><li>JavaFX</li><li>MySQL</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/asiliezar-2024342/TaKito" class="project-link" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1a7 7 0 0 0-2.2 13.6c.35.06.48-.15.48-.34v-1.2c-1.95.42-2.36-.94-2.36-.94-.32-.8-.78-1.02-.78-1.02-.64-.44.05-.43.05-.43.7.05 1.07.72 1.07.72.63 1.07 1.65.76 2.05.58.06-.46.25-.76.45-.94-1.56-.18-3.2-.78-3.2-3.47 0-.77.28-1.4.72-1.89-.07-.18-.31-.9.07-1.87 0 0 .59-.19 1.94.72a6.7 6.7 0 0 1 3.53 0c1.35-.91 1.94-.72 1.94-.72.38.97.14 1.69.07 1.87.45.49.72 1.12.72 1.89 0 2.7-1.65 3.29-3.22 3.47.26.22.48.65.48 1.31v1.94c0 .19.13.41.49.34A7 7 0 0 0 8 1Z" fill="currentColor"/></svg>
+              Repositorio
+            </a>
+            <span class="project-link project-link--disabled">Sin despliegue público</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2025 · 5to -->
+      <article class="project-card reveal">
+        <div class="project-visual" style="--lqip:url(data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABwAwCdASoYABAAPt1apkyopSOiMAgBEBuJZQCdMoAEZw9IwAAA/u+lL0Vpw3hV2u8ewWacdnF4KQHqGmagVqYlfA01/noQnSw3Q/eYfbUq2CPux1JjUNSV5tS6iFsh70gCqCZRjNYVFVjojGluAAAA)">
+          <img src="images/vet.webp" alt="Captura del proyecto Veterinaria" class="project-img" width="720" height="467" decoding="async"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="project-img-placeholder">
+            <svg viewBox="0 0 24 24" width="26" height="26"><rect x="3.5" y="5" width="17" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8.5" cy="10" r="1.5" fill="currentColor"/><path d="m5 17 4.5-5 3.5 3.5 3-3 4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>images/vet.webp</span>
+          </div>
+          <span class="project-badge">2025 · 5to</span>
+        </div>
+        <div class="project-body">
+          <h3>Veterinaria</h3>
+          <p>Aplicación veterinaria en Python para administrar pacientes, consultas e información clínica.</p>
+          <ul class="project-tech">
+            <li>Python</li>
           </ul>
           <div class="project-links">
             <span class="project-link project-link--disabled">Repositorio privado</span>
@@ -616,16 +645,14 @@
         </div>
       </article>
 
-      </div>
+        </div>
 
-      <div class="carousel-controls">
-        <button class="carousel-arrow" id="projPrev" aria-label="Proyecto anterior">
-          <svg width="16" height="16" viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <div class="carousel-dots" id="projectDots" role="tablist" aria-label="Selecciona un proyecto"></div>
-        <button class="carousel-arrow" id="projNext" aria-label="Siguiente proyecto">
+        <button class="carousel-arrow carousel-arrow--next" id="projNext" aria-label="Siguiente proyecto">
           <svg width="16" height="16" viewBox="0 0 16 16"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
+      </div>
+      <div class="carousel-controls">
+        <div class="carousel-dots" id="projectDots" role="tablist" aria-label="Selecciona un proyecto"></div>
       </div>
     </div>
   </section>
@@ -698,10 +725,12 @@
   <section class="section contact" id="contacto" data-tab="contacto">
     <div class="section-head reveal">
       <span class="section-eyebrow">05 · Conectemos</span>
-      <h2 class="section-title">Contacto</h2>
-      <div class="availability-badge">
-        <span class="availability-dot" aria-hidden="true"></span>
-        Disponible para puestos de trabajo y proyectos freelance
+      <div class="contact-title-row">
+        <h2 class="section-title">Contacto</h2>
+        <div class="availability-badge">
+          <span class="availability-dot" aria-hidden="true"></span>
+          Disponible
+        </div>
       </div>
     </div>
 

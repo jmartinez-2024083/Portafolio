@@ -151,7 +151,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 .section-alt .skills-columns,
 .section-alt .timeline-track { max-width: var(--max-w); margin-left: auto; margin-right: auto; }
 
-.section-head { max-width: 640px; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+.section-head { max-width: 820px; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
 .section-eyebrow {
   display: block;
   font-family: var(--font-mono);
@@ -170,7 +170,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   margin-top: 1rem;
   color: var(--text-muted);
   font-size: 1.05rem;
-  max-width: 52ch;
+  max-width: 80ch;
 }
 
 /* ---------- REVEAL ANIMATION ---------- */
@@ -644,18 +644,15 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   padding: 0.35rem 0.75rem;
   border-radius: 999px;
 }
-.skill-tags-block--learning { margin-top: 2rem; }
-.skill-tags--learning li {
-  color: var(--accent);
-  border-color: var(--accent-soft);
-  border-style: dashed;
-  background: var(--accent-soft);
-}
-
+#tecnologias.section { padding-bottom: clamp(3.5rem, 5vw, 5rem); }
 /* ---------- PROJECTS (carrusel) ---------- */
 .projects-carousel {
   position: relative;
 }
+.carousel-stage {
+  position: relative;
+}
+#proyectos.section { padding-bottom: clamp(3rem, 5vw, 4.5rem); }
 .projects-track {
   position: relative;
   display: flex;
@@ -702,8 +699,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 1.5rem;
-  margin-top: 1.75rem;
+  margin-top: 1.25rem;
 }
 .carousel-arrow {
   width: 42px;
@@ -721,6 +717,21 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 .carousel-arrow:hover { border-color: var(--accent); color: var(--accent); }
 .carousel-arrow:active { transform: scale(0.94); }
 .carousel-arrow:disabled { opacity: 0.35; pointer-events: none; }
+.carousel-arrow--prev,
+.carousel-arrow--next {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.carousel-arrow--prev { left: calc(0.5rem - var(--gutter)); }
+.carousel-arrow--next { right: calc(0.5rem - var(--gutter)); }
+.carousel-arrow--prev:active,
+.carousel-arrow--next:active { transform: translateY(-50%) scale(0.94); }
+@media (min-width: 1360px) {
+  .carousel-arrow--prev { left: -3.5rem; }
+  .carousel-arrow--next { right: -3.5rem; }
+}
 .carousel-dots { display: flex; align-items: center; gap: 0.55rem; }
 .carousel-dot {
   width: 8px;
@@ -792,7 +803,17 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 
 .project-body { padding: 1.6rem 1.6rem 1.8rem; }
 .project-body h3 { font-size: 1.3rem; font-weight: 500; margin-bottom: 0.6rem; }
-.project-body > p { color: var(--text-muted); font-size: 0.93rem; line-height: 1.6; margin-bottom: 1.2rem; }
+.project-body > p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  color: var(--text-muted);
+  font-size: 0.93rem;
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+  text-align: justify;
+}
 
 .project-tech {
   display: flex;
@@ -889,6 +910,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   padding-top: clamp(2rem, 4vw, 3rem);
   border-top: 1px solid var(--border);
 }
+#contacto.section { padding-bottom: 2rem; }
 .contact-main {
   display: flex;
   flex-direction: column;
@@ -969,6 +991,13 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   font-size: 0.78rem;
   color: var(--text-muted);
 }
+.contact-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+}
+.contact-title-row .availability-badge { margin-top: 0; }
 .availability-dot {
   width: 8px;
   height: 8px;
@@ -1160,6 +1189,86 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   .hero { padding-top: 7rem; }
   .philosophy { padding: 4rem var(--gutter); }
   .to-top { right: 1rem; bottom: 1rem; }
+
+  #proyectos .section-head { margin-bottom: 1.5rem; }
+  #proyectos .carousel-controls { margin-top: 1rem; }
+
+  #contacto.section {
+    padding-top: 4.5rem;
+    padding-bottom: 2rem;
+  }
+  #contacto .section-head { margin-bottom: 1.25rem; }
+  #contacto .availability-badge {
+    margin-top: 0;
+    padding: 0.35rem 0.65rem;
+    font-size: 0.68rem;
+  }
+  #contacto .contact-panel {
+    gap: 1.1rem;
+    padding-top: 1rem;
+  }
+  #contacto .contact-eyebrow {
+    margin-bottom: 0.55rem;
+    font-size: 0.9rem;
+  }
+  #contacto .contact-email-link {
+    gap: 0.4rem;
+    font-size: clamp(1.1rem, 5vw, 1.25rem);
+  }
+  #contacto .contact-hint {
+    margin-top: 0.75rem;
+    font-size: 0.82rem;
+  }
+  #contacto .contact-topics {
+    gap: 0.35rem;
+    margin-top: 0.65rem;
+  }
+  #contacto .contact-topics li {
+    padding: 0.25rem 0.55rem;
+    font-size: 0.66rem;
+  }
+  #contacto .contact-channels {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.55rem;
+    padding-top: 1rem;
+  }
+  #contacto .channel {
+    width: auto;
+    min-width: 0;
+    gap: 0.35rem;
+  }
+  #contacto .channel-icon {
+    width: 40px;
+    height: 40px;
+  }
+  #contacto .channel-label {
+    font-size: 0.58rem;
+    overflow-wrap: anywhere;
+  }
+  #contacto .contact-closing {
+    max-width: none;
+    margin-top: 0;
+    padding-top: 0.75rem;
+    font-size: 0.85rem;
+    line-height: 1.45;
+  }
+}
+
+@media (max-width: 360px) {
+  #contacto.section {
+    padding-top: 3.5rem;
+    padding-bottom: 1rem;
+  }
+  #contacto .section-head { margin-bottom: 0.85rem; }
+  #contacto .contact-panel { gap: 0.8rem; }
+  #contacto .contact-email-link { font-size: 0.95rem; }
+  #contacto .contact-email-link svg { display: none; }
+  #contacto .contact-topics li {
+    padding: 0.2rem 0.35rem;
+    font-size: 0.6rem;
+  }
+  #contacto .channel-label { overflow-wrap: normal; }
 }
 
 /* ---------- SITIO POR PESTAÑAS: solo una sección visible a la vez ---------- */
